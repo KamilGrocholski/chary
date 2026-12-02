@@ -122,6 +122,12 @@
           "startedAt": "2026-11-21T06:08:57.269Z",
           "filters": "worlds/aether/2026-11-21T06-08-57.f.json",
           "names": "worlds/aether/2026-11-21T06-08-57.n.json"
+        },
+        {
+          "id": "2026-12-02T06-37-19",
+          "startedAt": "2026-12-02T06:37:19.922Z",
+          "filters": "worlds/aether/2026-12-02T06-37-19.f.json",
+          "names": "worlds/aether/2026-12-02T06-37-19.n.json"
         }
       ]
     },
@@ -247,6 +253,12 @@
           "startedAt": "2026-11-21T06:17:16.143Z",
           "filters": "worlds/aldous/2026-11-21T06-17-16.f.json",
           "names": "worlds/aldous/2026-11-21T06-17-16.n.json"
+        },
+        {
+          "id": "2026-12-02T06-45-36",
+          "startedAt": "2026-12-02T06:45:36.294Z",
+          "filters": "worlds/aldous/2026-12-02T06-45-36.f.json",
+          "names": "worlds/aldous/2026-12-02T06-45-36.n.json"
         }
       ]
     },
@@ -372,6 +384,12 @@
           "startedAt": "2026-11-21T06:21:40.937Z",
           "filters": "worlds/berufs/2026-11-21T06-21-40.f.json",
           "names": "worlds/berufs/2026-11-21T06-21-40.n.json"
+        },
+        {
+          "id": "2026-12-02T06-50-01",
+          "startedAt": "2026-12-02T06:50:01.020Z",
+          "filters": "worlds/berufs/2026-12-02T06-50-01.f.json",
+          "names": "worlds/berufs/2026-12-02T06-50-01.n.json"
         }
       ]
     },
@@ -503,6 +521,12 @@
           "startedAt": "2026-11-21T06:24:38.193Z",
           "filters": "worlds/brutal/2026-11-21T06-24-38.f.json",
           "names": "worlds/brutal/2026-11-21T06-24-38.n.json"
+        },
+        {
+          "id": "2026-12-02T06-52-58",
+          "startedAt": "2026-12-02T06:52:58.700Z",
+          "filters": "worlds/brutal/2026-12-02T06-52-58.f.json",
+          "names": "worlds/brutal/2026-12-02T06-52-58.n.json"
         }
       ]
     },
@@ -628,6 +652,12 @@
           "startedAt": "2026-11-21T06:26:10.593Z",
           "filters": "worlds/classic/2026-11-21T06-26-10.f.json",
           "names": "worlds/classic/2026-11-21T06-26-10.n.json"
+        },
+        {
+          "id": "2026-12-02T06-54-31",
+          "startedAt": "2026-12-02T06:54:31.933Z",
+          "filters": "worlds/classic/2026-12-02T06-54-31.f.json",
+          "names": "worlds/classic/2026-12-02T06-54-31.n.json"
         }
       ]
     },
@@ -753,6 +783,12 @@
           "startedAt": "2026-11-21T06:33:11.599Z",
           "filters": "worlds/fobos/2026-11-21T06-33-11.f.json",
           "names": "worlds/fobos/2026-11-21T06-33-11.n.json"
+        },
+        {
+          "id": "2026-12-02T07-01-34",
+          "startedAt": "2026-12-02T07:01:34.793Z",
+          "filters": "worlds/fobos/2026-12-02T07-01-34.f.json",
+          "names": "worlds/fobos/2026-12-02T07-01-34.n.json"
         }
       ]
     },
@@ -878,6 +914,12 @@
           "startedAt": "2026-11-21T06:38:02.730Z",
           "filters": "worlds/gefion/2026-11-21T06-38-02.f.json",
           "names": "worlds/gefion/2026-11-21T06-38-02.n.json"
+        },
+        {
+          "id": "2026-12-02T07-06-27",
+          "startedAt": "2026-12-02T07:06:27.445Z",
+          "filters": "worlds/gefion/2026-12-02T07-06-27.f.json",
+          "names": "worlds/gefion/2026-12-02T07-06-27.n.json"
         }
       ]
     },
@@ -1003,6 +1045,12 @@
           "startedAt": "2026-11-21T06:43:13.754Z",
           "filters": "worlds/gordion/2026-11-21T06-43-13.f.json",
           "names": "worlds/gordion/2026-11-21T06-43-13.n.json"
+        },
+        {
+          "id": "2026-12-02T07-11-40",
+          "startedAt": "2026-12-02T07:11:40.921Z",
+          "filters": "worlds/gordion/2026-12-02T07-11-40.f.json",
+          "names": "worlds/gordion/2026-12-02T07-11-40.n.json"
         }
       ]
     },
@@ -1128,6 +1176,12 @@
           "startedAt": "2026-11-21T07:00:42.360Z",
           "filters": "worlds/hutena/2026-11-21T07-00-42.f.json",
           "names": "worlds/hutena/2026-11-21T07-00-42.n.json"
+        },
+        {
+          "id": "2026-12-02T07-29-05",
+          "startedAt": "2026-12-02T07:29:05.141Z",
+          "filters": "worlds/hutena/2026-12-02T07-29-05.f.json",
+          "names": "worlds/hutena/2026-12-02T07-29-05.n.json"
         }
       ]
     },
@@ -1253,6 +1307,12 @@
           "startedAt": "2026-11-21T07:06:26.004Z",
           "filters": "worlds/jaruna/2026-11-21T07-06-26.f.json",
           "names": "worlds/jaruna/2026-11-21T07-06-26.n.json"
+        },
+        {
+          "id": "2026-12-02T07-34-50",
+          "startedAt": "2026-12-02T07:34:50.319Z",
+          "filters": "worlds/jaruna/2026-12-02T07-34-50.f.json",
+          "names": "worlds/jaruna/2026-12-02T07-34-50.n.json"
         }
       ]
     },
@@ -1378,6 +1438,12 @@
           "startedAt": "2026-11-21T07:12:39.937Z",
           "filters": "worlds/katahha/2026-11-21T07-12-39.f.json",
           "names": "worlds/katahha/2026-11-21T07-12-39.n.json"
+        },
+        {
+          "id": "2026-12-02T07-41-03",
+          "startedAt": "2026-12-02T07:41:03.427Z",
+          "filters": "worlds/katahha/2026-12-02T07-41-03.f.json",
+          "names": "worlds/katahha/2026-12-02T07-41-03.n.json"
         }
       ]
     },
@@ -1503,6 +1569,12 @@
           "startedAt": "2026-11-21T07:19:30.191Z",
           "filters": "worlds/lelwani/2026-11-21T07-19-30.f.json",
           "names": "worlds/lelwani/2026-11-21T07-19-30.n.json"
+        },
+        {
+          "id": "2026-12-02T07-47-54",
+          "startedAt": "2026-12-02T07:47:54.520Z",
+          "filters": "worlds/lelwani/2026-12-02T07-47-54.f.json",
+          "names": "worlds/lelwani/2026-12-02T07-47-54.n.json"
         }
       ]
     },
@@ -1574,6 +1646,12 @@
           "startedAt": "2026-11-21T07:24:51.738Z",
           "filters": "worlds/luvia/2026-11-21T07-24-51.f.json",
           "names": "worlds/luvia/2026-11-21T07-24-51.n.json"
+        },
+        {
+          "id": "2026-12-02T07-53-16",
+          "startedAt": "2026-12-02T07:53:16.956Z",
+          "filters": "worlds/luvia/2026-12-02T07-53-16.f.json",
+          "names": "worlds/luvia/2026-12-02T07-53-16.n.json"
         }
       ]
     },
@@ -1699,6 +1777,12 @@
           "startedAt": "2026-11-21T07:39:41.121Z",
           "filters": "worlds/majuna/2026-11-21T07-39-41.f.json",
           "names": "worlds/majuna/2026-11-21T07-39-41.n.json"
+        },
+        {
+          "id": "2026-12-02T08-08-53",
+          "startedAt": "2026-12-02T08:08:53.744Z",
+          "filters": "worlds/majuna/2026-12-02T08-08-53.f.json",
+          "names": "worlds/majuna/2026-12-02T08-08-53.n.json"
         }
       ]
     },
@@ -1824,6 +1908,12 @@
           "startedAt": "2026-11-21T07:46:42.821Z",
           "filters": "worlds/nomada/2026-11-21T07-46-42.f.json",
           "names": "worlds/nomada/2026-11-21T07-46-42.n.json"
+        },
+        {
+          "id": "2026-12-02T08-15-59",
+          "startedAt": "2026-12-02T08:15:59.225Z",
+          "filters": "worlds/nomada/2026-12-02T08-15-59.f.json",
+          "names": "worlds/nomada/2026-12-02T08-15-59.n.json"
         }
       ]
     },
@@ -1949,6 +2039,12 @@
           "startedAt": "2026-11-21T07:50:29.101Z",
           "filters": "worlds/perkun/2026-11-21T07-50-29.f.json",
           "names": "worlds/perkun/2026-11-21T07-50-29.n.json"
+        },
+        {
+          "id": "2026-12-02T08-19-47",
+          "startedAt": "2026-12-02T08:19:47.724Z",
+          "filters": "worlds/perkun/2026-12-02T08-19-47.f.json",
+          "names": "worlds/perkun/2026-12-02T08-19-47.n.json"
         }
       ]
     },
@@ -2074,6 +2170,12 @@
           "startedAt": "2026-11-21T07:53:22.295Z",
           "filters": "worlds/tarhuna/2026-11-21T07-53-22.f.json",
           "names": "worlds/tarhuna/2026-11-21T07-53-22.n.json"
+        },
+        {
+          "id": "2026-12-02T08-22-41",
+          "startedAt": "2026-12-02T08:22:41.657Z",
+          "filters": "worlds/tarhuna/2026-12-02T08-22-41.f.json",
+          "names": "worlds/tarhuna/2026-12-02T08-22-41.n.json"
         }
       ]
     },
@@ -2199,6 +2301,12 @@
           "startedAt": "2026-11-21T07:59:24.771Z",
           "filters": "worlds/telawel/2026-11-21T07-59-24.f.json",
           "names": "worlds/telawel/2026-11-21T07-59-24.n.json"
+        },
+        {
+          "id": "2026-12-02T08-28-46",
+          "startedAt": "2026-12-02T08:28:46.544Z",
+          "filters": "worlds/telawel/2026-12-02T08-28-46.f.json",
+          "names": "worlds/telawel/2026-12-02T08-28-46.n.json"
         }
       ]
     },
@@ -2324,6 +2432,12 @@
           "startedAt": "2026-11-21T08:05:10.929Z",
           "filters": "worlds/tempest/2026-11-21T08-05-10.f.json",
           "names": "worlds/tempest/2026-11-21T08-05-10.n.json"
+        },
+        {
+          "id": "2026-12-02T08-34-35",
+          "startedAt": "2026-12-02T08:34:35.362Z",
+          "filters": "worlds/tempest/2026-12-02T08-34-35.f.json",
+          "names": "worlds/tempest/2026-12-02T08-34-35.n.json"
         }
       ]
     },
@@ -2449,6 +2563,12 @@
           "startedAt": "2026-11-21T08:09:09.003Z",
           "filters": "worlds/zemyna/2026-11-21T08-09-09.f.json",
           "names": "worlds/zemyna/2026-11-21T08-09-09.n.json"
+        },
+        {
+          "id": "2026-12-02T08-38-32",
+          "startedAt": "2026-12-02T08:38:32.751Z",
+          "filters": "worlds/zemyna/2026-12-02T08-38-32.f.json",
+          "names": "worlds/zemyna/2026-12-02T08-38-32.n.json"
         }
       ]
     },
@@ -2574,6 +2694,12 @@
           "startedAt": "2026-11-21T08:13:59.280Z",
           "filters": "worlds/zorza/2026-11-21T08-13-59.f.json",
           "names": "worlds/zorza/2026-11-21T08-13-59.n.json"
+        },
+        {
+          "id": "2026-12-02T08-43-22",
+          "startedAt": "2026-12-02T08:43:22.524Z",
+          "filters": "worlds/zorza/2026-12-02T08-43-22.f.json",
+          "names": "worlds/zorza/2026-12-02T08-43-22.n.json"
         }
       ]
     }
